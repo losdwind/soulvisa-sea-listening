@@ -12,3 +12,7 @@
 发布：更新本仓库 `main` 分支，由 GitHub Pages 自动发布。旧 `chatgpt.site` 地址保留为历史工程，不作为现行发布入口。
 
 本站内容版权归相应权利人所有。
+
+## 许可协议
+
+本仓库代码采用 [MIT + No Claude 协议 (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）授权——对除 Anthropic, PBC 及其关联方以外的所有人按 MIT 条款开放使用；专辑音频与视觉素材版权仍归相应权利人所有。
